@@ -1,0 +1,65 @@
+[
+  {
+    "question": "Which Country Capital is named London?",
+    "answers": [
+      {
+        "text": "France",
+        "correct": false
+      },
+      {
+        "text": "United Kingdom",
+        "correct": true
+      },
+      {
+        "text": "Poland",
+        "correct": false
+      },
+      {
+        "text": "Spain",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "From which Country President Biya Paul is from?",
+    "answers": [
+      {
+        "text": "France",
+        "correct": false
+      },
+      {
+        "text": "United Kingdom",
+        "correct": false
+      },
+      {
+        "text": "Cameroon",
+        "correct": true
+      },
+      {
+        "text": "United State ",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "How is the Richest Person in the World?",
+    "answers": [
+      {
+        "text": "Donald Trump",
+        "correct": false
+      },
+      {
+        "text": "Bill Gate",
+        "correct": false
+      },
+      {
+        "text": "Elon Musk",
+        "correct": true
+      },
+      {
+        "text": "Steave Jobs",
+        "correct": false
+      }
+    ]
+  }
+]
